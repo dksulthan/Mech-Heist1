@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Non-Technical Events | MECH HEIST' 26</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Stardos+Stencil:wght@400;700&family=Dancing+Script:wght@400;700&family=Orbitron:wght@400;700;900&family=Poppins:wght@300;400;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Specific page overrides if needed */
+        .page-header {
+            text-align: center;
+            padding: 40px 0 50px;
+        }
+
+        .back-btn-container {
+            text-align: center;
+            padding-top: 40px;
+        }
+
+        .back-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            color: var(--text-white);
+            font-family: var(--font-heading);
+            margin-bottom: 0;
+            padding: 10px 20px;
+            background: var(--glass-bg);
+            border: 1px solid var(--glass-border);
+            border-radius: 5px;
+            transition: all 0.3s;
+        }
+
+        .back-btn:hover {
+            border-color: var(--primary-orange);
+            box-shadow: 0 0 15px var(--primary-orange-glow);
+            transform: translateX(-5px);
+        }
+
+        .event-detail-card {
+            background: var(--bg-metal-grey);
+            border: 1px solid var(--glass-border);
+            border-left: 4px solid var(--primary-orange);
+            border-radius: 12px;
+            padding: 40px;
+            margin-bottom: 30px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+        }
+
+        .event-detail-card h2 {
+            font-family: var(--font-heading);
+            color: var(--primary-orange);
+            font-size: 2rem;
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .event-detail-card p {
+            font-size: 1.1rem;
+            line-height: 1.8;
+            color: var(--text-muted);
+            margin-bottom: 25px;
+        }
+
+        .event-rules h4 {
+            color: var(--text-white);
+            font-size: 1.2rem;
+            margin-bottom: 15px;
+            font-family: var(--font-heading);
+        }
+
+        .event-rules ul {
+            list-style: none;
+        }
+
+        .event-rules ul li {
+            position: relative;
+            padding-left: 25px;
+            margin-bottom: 10px;
+            color: var(--text-muted);
+        }
+
+        .event-rules ul li::before {
+            content: '\f0da';
+            font-family: 'Font Awesome 6 Free';
+            font-weight: 900;
+            position: absolute;
+            left: 0;
+            color: var(--primary-orange);
+        }
+
+        .register-btn {
+            display: inline-block;
+            margin-top: 20px;
+            background: rgba(255, 106, 0, 0.1);
+            border: 1px solid var(--primary-orange);
+            color: var(--text-white);
+            padding: 12px 25px;
+            border-radius: 5px;
+            font-family: var(--font-heading);
+            text-transform: uppercase;
+            transition: all 0.3s;
+        }
+
+        .register-btn:hover {
+            background: var(--primary-orange);
+            color: #000;
+            box-shadow: 0 0 15px var(--primary-orange-glow);
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body class="non-tech-theme">
+    <div id="particles-js"></div>
+
+    <!-- Cinematic HUD -->
+    <div id="loader">
+        <div class="loader-content">
+            <div class="loader-text">Infiltrating System...</div>
+            <div class="loader-bar">
+                <div class="loader-progress"></div>
+            </div>
+        </div>
+    </div>
+    <div class="hud-corner top-left"></div>
+    <div class="hud-corner top-right"></div>
+    <div class="hud-corner bottom-left"></div>
+    <div class="hud-corner bottom-right"></div>
+
+    <div class="container">
+        <div class="back-btn-container cinematic-fade">
+            <a href="index.html" class="back-btn"><i class="fa-solid fa-arrow-left"></i> Back to Main Mission</a>
+        </div>
+        <header class="page-header cinematic-fade">
+            <h1 class="main-title glow-red">NON-TECHNICAL EVENTS</h1>
+        </header>
+
+        <!-- Venue & Date Section -->
+        <section class="venue-date cinematic-slide-up">
+            <div class="info-card">
+                <i class="fa-regular fa-calendar-days icon-highlight"></i>
+                <p>Date: March 07, 2026</p>
+            </div>
+            <div class="info-card">
+                <i class="fa-solid fa-location-dot icon-highlight"></i>
+                <p>Venue: Mechanical Department</p>
+            </div>
+        </section>
+
+        <main>
+            <!-- Event 1 -->
+            <article class="event-detail-card cinematic-slide-up">
+                <h2><i class="fa-solid fa-bridge-water"></i> Load War – Bridge Edition</h2>
+                <p>Construct the strongest bridge structure using provided materials (like popsicle sticks, glue, etc.)
+                    and test its maximum load-bearing capacity before it breaks. It's a test of practical design and
+                    structural limits.</p>
+                <div class="event-rules">
+                    <h4><i class="fa-solid fa-clipboard-list"></i> Guidelines:</h4>
+                    <ul>
+                        <li>Team size limit: 3 - 4 members.</li>
+                        <li>Materials will be provided on the spot.</li>
+                        <li>The bridge must span a specified gap and withstand increasing weights.</li>
+                    </ul>
+                    <a href="https://docs.google.com/forms/d/e/1FAIpQLSeUBlWxIYW2Hu-k3RTOZSZogzBuKvIRU9T3k9_K2lgSQ9u_pw/viewform?usp=publish-editor"
+                        target="_blank" class="register-btn">Register Now</a>
+                </div>
+            </article>
+
+            <!-- Event 2 -->
+            <article class="event-detail-card cinematic-slide-up">
+                <h2><i class="fa-solid fa-truck-fast"></i> Force Fusion – Drag & Dash</h2>
+                <p>A high-speed RC vehicle racing challenge where participants race their custom-built or modified
+                    remote-controlled vehicles through an obstacle-filled drag track. Speed, control, and vehicle
+                    stability are key.</p>
+                <div class="event-rules">
+                    <h4><i class="fa-solid fa-clipboard-list"></i> Guidelines:</h4>
+                    <ul>
+                        <li>Team size limit: 2 - 3 members.</li>
+                        <li>Vehicles must meet dimensional and power constraints.</li>
+                        <li>Points are awarded for speed and successfully overcoming obstacles without crashing.</li>
+                    </ul>
+                    <a href="https://docs.google.com/forms/d/e/1FAIpQLScsGmdcPLTDJom2hJBRFqVa6ey7Gi2Ldo1zxzqTh_PQSF27HA/viewform?usp=dialog"
+                        target="_blank" class="register-btn">Register Now</a>
+                </div>
+            </article>
+
+            <!-- Event 3 -->
+            <article class="event-detail-card cinematic-slide-up">
+                <h2><i class="fa-solid fa-map-location-dot"></i> Treasure Hunt</h2>
+                <p>Embark on an exciting journey across the campus! Solve mechanical engineering-themed clues and
+                    riddles to find the next hidden location. The fastest team to crack all clues and find the ultimate
+                    'treasure' wins.</p>
+                <div class="event-rules">
+                    <h4><i class="fa-solid fa-clipboard-list"></i> Guidelines:</h4>
+                    <ul>
+                        <li>Team size limit: 4 members.</li>
+                        <li>No external help or electronic gadgets allowed for solving clues.</li>
+                        <li>Familiarity with basic engineering principles and campus layout helps!</li>
+                    </ul>
+                    <a href="https://docs.google.com/forms/d/e/1FAIpQLSfuJAMcCOYeYic0Dbh4_l6a3C9qY40HgIvxs7I9AoHEdQlrYg/viewform?usp=dialog"
+                        target="_blank" class="register-btn">Register Now</a>
+                </div>
+            </article>
+
+            <!-- Event 4 -->
+            <article class="event-detail-card cinematic-slide-up">
+                <h2><i class="fa-solid fa-puzzle-piece"></i> Blind Assembly Challenge</h2>
+                <p>A fun yet challenging event where one team member is blindfolded and must assemble a small mechanical
+                    component or mechanism using solely verbal instructions provided by their teammate.</p>
+                <div class="event-rules">
+                    <h4><i class="fa-solid fa-clipboard-list"></i> Guidelines:</h4>
+                    <ul>
+                        <li>Team size limit: 2 members (1 Assembler + 1 Guide).</li>
+                        <li>The assembler must remain blindfolded throughout the task.</li>
+                        <li>Judging is based on assembly accuracy and completion time.</li>
+                    </ul>
+                    <a href="https://docs.google.com/forms/d/e/1FAIpQLSdEXS2RyPFs1RSR16gbMjKp9WCm2vI7j9Soefqj9bGghbPraQ/viewform?usp=publish-editor"
+                        target="_blank" class="register-btn">Register Now</a>
+                </div>
+            </article>
+        </main>
+
+        <!-- Footer Section -->
+        <footer class="footer cinematic-slide-up">
+            <div class="footer-container">
+                <div class="footer-box glass-panel">
+                    <h3><i class="fa-solid fa-user-tie"></i> Faculty Coordinator</h3>
+                    <p class="name">Mr. N. Muthu Saravanan</p>
+                    <p class="designation">AP / MECH</p>
+                </div>
+
+                <div class="footer-box glass-panel">
+                    <h3><i class="fa-solid fa-users"></i> Student Coordinators</h3>
+                    <div class="coordinator">
+                        <p class="name">I. M. Thanga Jaga Mathesh</p>
+                        <p class="contact"><i class="fa-solid fa-phone"></i> +91 9369746741</p>
+                    </div>
+                    <div class="coordinator">
+                        <p class="name">S. Gnana Murugan</p>
+                        <p class="contact"><i class="fa-solid fa-phone"></i> +91 91638532007</p>
+                    </div>
+                </div>
+
+                <div class="footer-box glass-panel social-links">
+                    <h3>Connect With Us</h3>
+                    <div class="social-icons">
+                        <a href="https://www.instagram.com/nec_mechanical?igsh=M2dmc3huMmhld20=" target="_blank"><i
+                                class="fa-brands fa-instagram"></i></a>
+                        <a href="https://www.linkedin.com/in/department-of-mechanical-engineering-nec-9b1a105b?utm_source=share_via&utm_content=profile&utm_medium=member_android"
+                            target="_blank" class="linkedin-link"><i class="fa-brands fa-linkedin"></i></a>
+                        <a href="mailto:saravananmech@nec.edu.in"><i class="fa-solid fa-envelope"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2026 MECH HEIST' 26. All rights reserved.</p>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Custom Cursor -->
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>

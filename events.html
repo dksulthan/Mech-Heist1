@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Technical Events | MECH HEIST' 26</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Stardos+Stencil:wght@400;700&family=Dancing+Script:wght@400;700&family=Orbitron:wght@400;700;900&family=Poppins:wght@300;400;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Specific page overrides if needed */
+        .page-header {
+            text-align: center;
+            padding: 40px 0 50px;
+        }
+
+        .back-btn-container {
+            text-align: center;
+            padding-top: 40px;
+        }
+
+        .back-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            color: var(--text-white);
+            font-family: var(--font-heading);
+            margin-bottom: 0;
+            padding: 10px 20px;
+            background: var(--glass-bg);
+            border: 1px solid var(--glass-border);
+            border-radius: 5px;
+            transition: all 0.3s;
+        }
+
+        .back-btn:hover {
+            border-color: var(--secondary-blue);
+            box-shadow: 0 0 15px var(--secondary-blue-glow);
+            transform: translateX(-5px);
+        }
+
+        .event-detail-card {
+            background: var(--bg-metal-grey);
+            border: 1px solid var(--glass-border);
+            border-left: 4px solid var(--secondary-blue);
+            border-radius: 12px;
+            padding: 40px;
+            margin-bottom: 30px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+        }
+
+        .event-detail-card h2 {
+            font-family: var(--font-heading);
+            color: var(--secondary-blue);
+            font-size: 2rem;
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .event-detail-card p {
+            font-size: 1.1rem;
+            line-height: 1.8;
+            color: var(--text-muted);
+            margin-bottom: 25px;
+        }
+
+        .event-rules h4 {
+            color: var(--text-white);
+            font-size: 1.2rem;
+            margin-bottom: 15px;
+            font-family: var(--font-heading);
+        }
+
+        .event-rules ul {
+            list-style: none;
+        }
+
+        .event-rules ul li {
+            position: relative;
+            padding-left: 25px;
+            margin-bottom: 10px;
+            color: var(--text-muted);
+        }
+
+        .event-rules ul li::before {
+            content: '\f0da';
+            font-family: 'Font Awesome 6 Free';
+            font-weight: 900;
+            position: absolute;
+            left: 0;
+            color: var(--secondary-blue);
+        }
+
+        .register-btn {
+            display: inline-block;
+            margin-top: 20px;
+            background: rgba(0, 191, 255, 0.1);
+            border: 1px solid var(--secondary-blue);
+            color: var(--text-white);
+            padding: 12px 25px;
+            border-radius: 5px;
+            font-family: var(--font-heading);
+            text-transform: uppercase;
+            transition: all 0.3s;
+        }
+
+        .register-btn:hover {
+            background: var(--secondary-blue);
+            color: #000;
+            box-shadow: 0 0 15px var(--secondary-blue-glow);
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body class="tech-theme">
+    <div id="particles-js"></div>
+
+    <!-- Cinematic HUD -->
+    <div id="loader">
+        <div class="loader-content">
+            <div class="loader-text">Decrypting Data...</div>
+            <div class="loader-bar">
+                <div class="loader-progress"></div>
+            </div>
+        </div>
+    </div>
+    <div class="hud-corner top-left"></div>
+    <div class="hud-corner top-right"></div>
+    <div class="hud-corner bottom-left"></div>
+    <div class="hud-corner bottom-right"></div>
+
+    <div class="container">
+        <div class="back-btn-container cinematic-fade">
+            <a href="index.html" class="back-btn"><i class="fa-solid fa-arrow-left"></i> Back to Main Mission</a>
+        </div>
+        <header class="page-header cinematic-fade">
+            <h1 class="main-title glow-red">TECHNICAL EVENTS</h1>
+        </header>
+
+        <!-- Venue & Date Section -->
+        <section class="venue-date cinematic-slide-up">
+            <div class="info-card">
+                <i class="fa-regular fa-calendar-days icon-highlight"></i>
+                <p>Date: March 07, 2026</p>
+            </div>
+            <div class="info-card">
+                <i class="fa-solid fa-location-dot icon-highlight"></i>
+                <p>Venue: Mechanical Department</p>
+            </div>
+        </section>
+
+        <main>
+            <!-- Event 1 -->
+            <article class="event-detail-card cinematic-slide-up">
+                <h2><i class="fa-solid fa-robot"></i> Mechathon 2026</h2>
+                <p>A rigorous 24-hour design and development marathon that tests your endurance, creativity, and
+                    mechanical engineering problem-solving skills. Participants will be given a real-world problem
+                    statement on the spot and must provide a viable, innovative prototype or CAD design solution.</p>
+                <div class="event-rules">
+                    <h4><i class="fa-solid fa-clipboard-list"></i> Guidelines:</h4>
+                    <ul>
+                        <li>Team size limit: 3 - 4 members.</li>
+                        <li>Topics will be revealed precisely at the start time.</li>
+                        <li>Bring your own laptops and required software (SolidWorks, AutoCAD, etc.).</li>
+                    </ul>
+                    <a href="https://docs.google.com/forms/d/e/1FAIpQLSe9kHdpnr6XinPXfSTL84j81G2P_n0g-tE433TMCvH3X30G1g/viewform?usp=publish-editor"
+                        target="_blank" class="register-btn">Register Now</a>
+                </div>
+            </article>
+
+            <!-- Event 2 -->
+            <article class="event-detail-card cinematic-slide-up">
+                <h2><i class="fa-solid fa-bolt"></i> Tech Titans Challenge</h2>
+                <p>An intense technical quiz and rapid-fire battle combining core mechanical engineering concepts,
+                    thermodynamics, fluid mechanics, and modern manufacturing techniques.</p>
+                <div class="event-rules">
+                    <h4><i class="fa-solid fa-clipboard-list"></i> Guidelines:</h4>
+                    <ul>
+                        <li>Team size limit: 2 members.</li>
+                        <li>Format: Preliminary test followed by an on-stage rapid-fire buzzer round.</li>
+                        <li>No electronic gadgets allowed inside the testing area.</li>
+                    </ul>
+                    <a href="https://forms.gle/RbzyuLKXGTcKRac98" target="_blank" class="register-btn">Register Now</a>
+                </div>
+            </article>
+
+            <!-- Event 3 -->
+            <article class="event-detail-card cinematic-slide-up">
+                <h2><i class="fa-solid fa-building"></i> Build the Future – Design the Structure</h2>
+                <p>A hardcore structural engineering test where participants must design and simulate an optimized
+                    structure capable of withstanding extreme dynamic loads, focusing on strength-to-weight ratio.</p>
+                <div class="event-rules">
+                    <h4><i class="fa-solid fa-clipboard-list"></i> Guidelines:</h4>
+                    <ul>
+                        <li>Individual or duo participation.</li>
+                        <li>Structures must be analyzed using standard FEA software tools.</li>
+                        <li>Presentation of stress and displacement results is mandatory.</li>
+                    </ul>
+                    <a href="https://docs.google.com/forms/d/e/1FAIpQLSeg35H-Xaf8GPoasB32-AImMHGS-P6D5YDtRaRHvFTfgzsR-w/viewform?usp=publish-edito"
+                        target="_blank" class="register-btn">Register Now</a>
+                </div>
+            </article>
+
+            <!-- Event 4 -->
+            <article class="event-detail-card cinematic-slide-up">
+                <h2><i class="fa-solid fa-code"></i> Mech Coding Challenge</h2>
+                <p>Who says mechanical engineers can't code? This event focuses on algorithmic logic and problem
+                    solving, utilizing Python, MATLAB, or C++ to solve complex mathematical and mechanical problems
+                    programmatically.</p>
+                <div class="event-rules">
+                    <h4><i class="fa-solid fa-clipboard-list"></i> Guidelines:</h4>
+                    <ul>
+                        <li>Individual participation only.</li>
+                        <li>Languages allowed: Python, C++, MATLAB.</li>
+                        <li>Evaluation is based on time efficiency and code logic.</li>
+                    </ul>
+                    <a href="https://docs.google.com/forms/d/e/1FAIpQLSeGNXzP0zYtVd0M-GToulggz0PohXlwPrtV9VkFhMvCeebYtw/viewform?usp=header"
+                        target="_blank" class="register-btn">Register Now</a>
+                </div>
+            </article>
+
+            <!-- Event 5 -->
+            <article class="event-detail-card cinematic-slide-up">
+                <h2><i class="fa-solid fa-microchip"></i> PromptX – The AI Design Battle (COMCAD)</h2>
+                <p>Welcome to the future of design. Participants will use AI-assisted tools and prompt engineering to
+                    generate complex, functional, and aesthetically pleasing mechanical designs based on a given
+                    scenario.</p>
+                <div class="event-rules">
+                    <h4><i class="fa-solid fa-clipboard-list"></i> Guidelines:</h4>
+                    <ul>
+                        <li>Individual participation.</li>
+                        <li>Participants will be judged on prompt precision, creativity, and final output functionality.
+                        </li>
+                        <li>Familiarity with Midjourney, ChatGPT, or AI CAD plugins is recommended.</li>
+                    </ul>
+                    <a href="https://www.canvaqr.com/RGCq7dQ5tZ" target="_blank" class="register-btn">Register Now</a>
+                </div>
+            </article>
+        </main>
+
+        <!-- Footer Section -->
+        <footer class="footer cinematic-slide-up">
+            <div class="footer-container">
+                <div class="footer-box glass-panel">
+                    <h3><i class="fa-solid fa-user-tie"></i> Faculty Coordinator</h3>
+                    <p class="name">Mr. N. Muthu Saravanan</p>
+                    <p class="designation">AP / MECH</p>
+                </div>
+
+                <div class="footer-box glass-panel">
+                    <h3><i class="fa-solid fa-users"></i> Student Coordinators</h3>
+                    <div class="coordinator">
+                        <p class="name">I. M. Thanga Jaga Mathesh</p>
+                        <p class="contact"><i class="fa-solid fa-phone"></i> +91 9369746741</p>
+                    </div>
+                    <div class="coordinator">
+                        <p class="name">S. Gnana Murugan</p>
+                        <p class="contact"><i class="fa-solid fa-phone"></i> +91 91638532007</p>
+                    </div>
+                </div>
+
+                <div class="footer-box glass-panel social-links">
+                    <h3>Connect With Us</h3>
+                    <div class="social-icons">
+                        <a href="https://www.instagram.com/nec_mechanical?igsh=M2dmc3huMmhld20=" target="_blank"><i
+                                class="fa-brands fa-instagram"></i></a>
+                        <a href="https://www.linkedin.com/in/department-of-mechanical-engineering-nec-9b1a105b?utm_source=share_via&utm_content=profile&utm_medium=member_android"
+                            target="_blank" class="linkedin-link"><i class="fa-brands fa-linkedin"></i></a>
+                        <a href="mailto:saravananmech@nec.edu.in"><i class="fa-solid fa-envelope"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2026 MECH HEIST' 26. All rights reserved.</p>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Custom Cursor -->
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>

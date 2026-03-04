@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MECH HEIST' 26</title>
+    <!-- Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Stardos+Stencil:wght@400;700&family=Dancing+Script:wght@400;700&family=Orbitron:wght@400;700;900&family=Poppins:wght@300;400;600&display=swap"
+        rel="stylesheet">
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<!-- Particles background wrapper -->
+<div id="particles-js"></div>
+
+<!-- Cinematic HUD -->
+<div id="loader">
+    <div class="loader-content">
+        <div class="loader-text">Initializing Heist...</div>
+        <div class="loader-bar">
+            <div class="loader-progress"></div>
+        </div>
+    </div>
+</div>
+<div class="hud-corner top-left"></div>
+<div class="hud-corner top-right"></div>
+<div class="hud-corner bottom-left"></div>
+<div class="hud-corner bottom-right"></div>
+
+<main class="container">
+    <!-- Top Section -->
+    <header class="hero-section cinematic-fade">
+        <h3 class="dept-title">Department of Mechanical Engineering</h3>
+        <h1 class="main-title glow-red glitch" data-text="MECH HEIST' 26">MECH HEIST' 26</h1>
+    </header>
+
+
+    <!-- Buttons Section -->
+    <section class="buttons-section cinematic-slide-up">
+        <div class="button-container">
+            <button id="techBtn" class="btn tech-btn active" onclick="showTechnical()">
+                <i class="fa-solid fa-gear"></i> Technical Events
+            </button>
+            <button id="nonTechBtn" class="btn nontech-btn" onclick="showNonTechnical()">
+                <i class="fa-solid fa-gamepad"></i> Non-Technical Events
+            </button>
+        </div>
+    </section>
+
+    <!-- Venue & Date Section -->
+    <section class="venue-date cinematic-slide-up">
+        <div class="info-card">
+            <i class="fa-regular fa-calendar-days icon-highlight"></i>
+            <p>Date: March 07, 2026</p>
+        </div>
+        <div class="info-card">
+            <i class="fa-solid fa-location-dot icon-highlight"></i>
+            <p>Venue: Mechanical Department</p>
+        </div>
+    </section>
+
+    <!-- Events Container -->
+    <section class="events-wrapper">
+        <!-- Technical Events Section -->
+        <div id="technical-section" class="events-section active fade-in">
+            <a href="events.html" class="card tech-card">
+                <i class="fa-solid fa-robot card-icon"></i>
+                <div class="card-content">
+                    <h3>Mechathon 2026</h3>
+                    <p>24-hour design and development marathon.</p>
+                    <span class="click-hint">Click for details <i class="fa-solid fa-arrow-right"></i></span>
+                </div>
+            </a>
+            <a href="events.html" class="card tech-card">
+                <i class="fa-solid fa-bolt card-icon"></i>
+                <div class="card-content">
+                    <h3>Tech Titans Challenge</h3>
+                    <p>Battle of the engineering masterminds.</p>
+                    <span class="click-hint">Click for details <i class="fa-solid fa-arrow-right"></i></span>
+                </div>
+            </a>
+            <a href="events.html" class="card tech-card">
+                <i class="fa-solid fa-building card-icon"></i>
+                <div class="card-content">
+                    <h3>Build the Future – Design the Structure</h3>
+                    <p>Structural engineering and CAD design test.</p>
+                    <span class="click-hint">Click for details <i class="fa-solid fa-arrow-right"></i></span>
+                </div>
+            </a>
+            <a href="events.html" class="card tech-card">
+                <i class="fa-solid fa-code card-icon"></i>
+                <div class="card-content">
+                    <h3>Mech Coding Challenge</h3>
+                    <p>Algorithm and logic problem solving for Mech Engineers.</p>
+                    <span class="click-hint">Click for details <i class="fa-solid fa-arrow-right"></i></span>
+                </div>
+            </a>
+            <a href="events.html" class="card tech-card">
+                <i class="fa-solid fa-microchip card-icon"></i>
+                <div class="card-content">
+                    <h3>PromptX – The AI Design Battle (COMCAD)</h3>
+                    <p>AI-assisted generative design competition.</p>
+                    <span class="click-hint">Click for details <i class="fa-solid fa-arrow-right"></i></span>
+                </div>
+            </a>
+        </div>
+
+        <!-- Non-Technical Events Section -->
+        <div id="nontechnical-section" class="events-section fade-in" style="display: none;">
+            <a href="nontech-events.html" class="card nontech-card">
+                <i class="fa-solid fa-bridge-water card-icon"></i>
+                <div class="card-content">
+                    <h3>Load War – Bridge Edition</h3>
+                    <p>Construct the strongest bridge structure.</p>
+                    <span class="click-hint">Click for details <i class="fa-solid fa-arrow-right"></i></span>
+                </div>
+            </a>
+            <a href="nontech-events.html" class="card nontech-card">
+                <i class="fa-solid fa-truck-fast card-icon"></i>
+                <div class="card-content">
+                    <h3>Force Fusion – Drag & Dash</h3>
+                    <p>High-speed rc vehicle racing challenge.</p>
+                    <span class="click-hint">Click for details <i class="fa-solid fa-arrow-right"></i></span>
+                </div>
+            </a>
+            <a href="nontech-events.html" class="card nontech-card">
+                <i class="fa-solid fa-map-location-dot card-icon"></i>
+                <div class="card-content">
+                    <h3>Treasure Hunt</h3>
+                    <p>Solve clues hidden across the campus.</p>
+                    <span class="click-hint">Click for details <i class="fa-solid fa-arrow-right"></i></span>
+                </div>
+            </a>
+            <a href="nontech-events.html" class="card nontech-card">
+                <i class="fa-solid fa-puzzle-piece card-icon"></i>
+                <div class="card-content">
+                    <h3>Blind Assembly Challenge</h3>
+                    <p>Assemble mechanical parts blindfolded.</p>
+                    <span class="click-hint">Click for details <i class="fa-solid fa-arrow-right"></i></span>
+                </div>
+            </a>
+        </div>
+    </section>
+</main>
+
+<!-- Footer Section -->
+<footer class="footer cinematic-slide-up">
+    <div class="footer-container">
+        <div class="footer-box glass-panel">
+            <h3><i class="fa-solid fa-user-tie"></i> Faculty Coordinator</h3>
+            <p class="name">Mr. N. Muthu Saravanan</p>
+            <p class="designation">AP / MECH</p>
+        </div>
+
+        <div class="footer-box glass-panel">
+            <h3><i class="fa-solid fa-users"></i> Student Coordinators</h3>
+            <div class="coordinator">
+                <p class="name">I. M. Thanga Jaga Mathesh</p>
+                <p class="contact"><i class="fa-solid fa-phone"></i> +91 9369746741</p>
+            </div>
+            <div class="coordinator">
+                <p class="name">S. Gnana Murugan</p>
+                <p class="contact"><i class="fa-solid fa-phone"></i> +91 91638532007</p>
+            </div>
+        </div>
+
+        <div class="footer-box glass-panel social-links">
+            <h3>Connect With Us</h3>
+            <div class="social-icons">
+                <a href="https://www.instagram.com/nec_mechanical?igsh=M2dmc3huMmhld20=" target="_blank"><i
+                        class="fa-brands fa-instagram"></i></a>
+                <a href="https://www.linkedin.com/in/department-of-mechanical-engineering-nec-9b1a105b?utm_source=share_via&utm_content=profile&utm_medium=member_android"
+                    target="_blank" class="linkedin-link"><i class="fa-brands fa-linkedin"></i></a>
+                <a href="mailto:saravananmech@nec.edu.in"><i class="fa-solid fa-envelope"></i></a>
+            </div>
+        </div>
+    </div>
+    <div class="copyright">
+        <p>&copy; 2026 MECH HEIST' 26. All rights reserved.</p>
+    </div>
+</footer>
+
+<!-- Custom Cursor -->
+<div class="cursor-dot"></div>
+<div class="cursor-outline"></div>
+
+<!-- Particles.js for background sparks/floating elements -->
+<script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+<script src="script.js"></script>
+</body>
+
+</html>

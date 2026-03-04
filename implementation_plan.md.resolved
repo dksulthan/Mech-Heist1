@@ -1,0 +1,29 @@
+# MECH HEIST' 26 Website Implementation Plan
+
+The objective is to create a responsive, dark-tech, Money-Heist thematic webpage for a national-level mechanical engineering symposium. 
+
+## Proposed Changes
+
+We will build the site primarily using clean, modular HTML, CSS, and vanilla JS to maintain rapid performance and high aesthetic control over the "cinematic" and "glass" effects.
+
+---
+
+### Website Core
+
+- [NEW] `index.html` (Main landing page with Hero, About, Events toggle, and Footer)
+- [NEW] `events.html` (Dedicated page for Technical Event details as requested: "Enter to new page to show Event")
+- [NEW] `style.css` (Handles the Dark Black, Dark Grey, Mech Orange, and Electric Blue palette, styling, layout, glassmorphism, glowing hover cards, and fonts: Orbitron & Poppins)
+- [NEW] `script.js` (Handles the cinematic scroll animations, tab toggling between Tech/Non-Tech events, and page transitions)
+- [NEW] `images/` directory will be set up to hold the mechanical dark background, or we will source a high-quality free unsplash image for the background.
+
+## Verification Plan
+
+### Automated Tests
+- Validate HTML/CSS formatting.
+
+### Manual Verification
+- Verify the website loads properly in the browser (using browser tool).
+- Test the toggle functionality between Technical and Non-Technical events.
+- Test hover effects and glowing cinematic animations on cards.
+- Test the "New Page" navigation for detailed technical events.
+- Validate Mobile responsiveness.
